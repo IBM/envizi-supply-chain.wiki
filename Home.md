@@ -1,11 +1,11 @@
 Welcome to the intelligence-suite-data-import-export wiki!
 
-# Supply Chain Intelligence Suite data model information
+## Supply Chain Intelligence Suite data model information
 * [Data dictionary](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20data%20dictionary.xlsx)
 * [CSV import data model](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20CSV%20data%20model.xlsx)
 * [Sample data for import](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/Sample%20data.zip)
 
-# Bulk data management
+## Bulk data management
 * [Data Import 101](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Import-101) - Learn to import bulk data by creating import rules and by uploading object files to IBM Cloud Object Storage.
 * [Data Export 101](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Export-101) - Create a rule that exports a subset of your event data to an IBM Cloud Object Storage bucket of your choosing.
 * [Data Import 102](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Import-102) - Learn to import bulk CSV data by creating import rules with transform and by uploading CSV object files to IBM Cloud Object Storage.

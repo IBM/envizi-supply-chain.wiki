@@ -13,7 +13,7 @@ Click "Learn more" then "Request setup" to send an email to the product team. (N
 ![image](https://user-images.githubusercontent.com/91155826/161436245-00ee76db-e30d-4cf7-8904-dd04aa531f0e.png)
 
 ------
-## Demo and pilot accounts
+## Demo and trial accounts
 
 ### Step 1 - Request Severe Weather Events enablement
 

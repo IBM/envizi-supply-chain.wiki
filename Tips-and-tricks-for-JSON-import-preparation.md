@@ -33,7 +33,10 @@ Resulting file will look something like this:
 ![image](https://user-images.githubusercontent.com/91155826/173906047-a59bfa1c-fc4f-40bc-a22a-f024211290df.png)
 
 ### 5. Go to https://www.convertcsv.com/csv-to-json.htm
-Select these options and Convert
+Select these options
 ![image](https://user-images.githubusercontent.com/91155826/173906119-299887c5-4850-4146-8ebf-fe1e3c0cba2d.png)
 
-### 6. Upload to COS
+You probably also want to check this to suppress any empty values
+![image](https://user-images.githubusercontent.com/91155826/173978576-2577a5aa-f49a-44e4-ae99-5e7def518ccf.png)
+
+### 6. Convert to json, save locally, and upload to COS

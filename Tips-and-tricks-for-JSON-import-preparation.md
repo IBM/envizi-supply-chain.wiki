@@ -40,6 +40,6 @@ Select these options
 
 You probably also want to check this to suppress any empty values
 
-![image](https://user-images.githubusercontent.com/91155826/173978576-2577a5aa-f49a-44e4-ae99-5e7def518ccf.png)
+![image](https://user-images.githubusercontent.com/91155826/173978737-6156f3c2-42fa-4c43-9ea9-9e4963f8b123.png)
 
 ### 6. Convert to json, save locally, and upload to COS

@@ -34,7 +34,7 @@ Resulting file will look something like this:
 ![image](https://user-images.githubusercontent.com/91155826/173906047-a59bfa1c-fc4f-40bc-a22a-f024211290df.png)
 
 ### 5. Go to https://www.convertcsv.com/csv-to-json.htm
-Select these options
+Select these options under `Step 3: Choose output options (optional)`
 
 ![image](https://user-images.githubusercontent.com/91155826/173906119-299887c5-4850-4146-8ebf-fe1e3c0cba2d.png)
 

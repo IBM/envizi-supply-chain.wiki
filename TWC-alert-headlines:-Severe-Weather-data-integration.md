@@ -17,7 +17,7 @@ Click "Learn more" then "Request setup" to send an email to the product team. (N
 
 ### Step 1 - Request Severe Weather Events enablement
 
-Contact the IBM SCIS team directly with a request register the Severe Weather Events key for your instance.  Please provide your `orgId`, `tenantId`, and an explanation of the demo or customer scenario.  The operations team will register the appropriate COS key to your organization.
+Contact the IBM SCIS team via slack via the internal channel #scis-adopter-help with a request register the Severe Weather Events key for your instance.  Please provide your `orgId`, `tenantId`, and an explanation of the demo or customer scenario.  The operations team will register the appropriate COS key to your organization.
 
 ### Step 2 - Register the Severe Weather Events import rule
 

@@ -7,18 +7,18 @@ Instructions for loading LightTree sample data to Envizi-SCI (no integration)
 
 ## Steps
 1. Import CSV master data – type is as follows
- 1. Catalog
- 1. Product
- 1. Location
- 1. Organization
- 1. Contact
+  1. Catalog
+  1. Product
+  1. Location
+  1. Organization
+  1. Contact
 2. Import CSV pcf files – type is ComplianceRecord
- 1. Holloway - PCF Requests - Populated
- 1. Litesource - PCF Requests - Populated
- 1. McGrey - PCF Requests - Populated
+  1. Holloway - PCF Requests - Populated
+  1. Litesource - PCF Requests - Populated
+  1. McGrey - PCF Requests - Populated
 3. Import CSV orders and orderlines - type is as follows
- 1. Orderline
- 2. Order
+  1. Orderline
+  2. Order
 4. Mark 3 suppliers as material
  1. Supplier engagement, first tab
  2. Click “Mark as material” for each of these 3 suppliers

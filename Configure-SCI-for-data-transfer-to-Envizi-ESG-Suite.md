@@ -16,20 +16,20 @@ Instructions for a implementation Admin (Services, POC owner, Business partner) 
 ### 2. Define the S3 integration (Envizi-SCI)
 - Navigate to **Data Management → Cloud storage**
 - Click **Add storage bucket**
- - Name = Envizi bucket
- - Select Type = **Amazon Cloud Object Storage (AWS-S3)**
+  - Name = Envizi bucket
+  - Select Type = **Amazon Cloud Object Storage (AWS-S3)**
 - Click Configure
- - Bucket region = from above
- - Bucket name = from above
- - Select Bucket location endpoint = https://s3.amazonaws.com
- - Bucket access key Id = from above
- - Default file location = from above
- - Click on **Click here to upload or update an API key**
-  - API key name = "<organization name> SCI S3 SCI key"
-  - API key = from above
+  - Bucket region = from above
+  - Bucket name = from above
+  - Select Bucket location endpoint = https://s3.amazonaws.com
+  - Bucket access key Id = from above
+  - Default file location = from above
+  - Click on **Click here to upload or update an API key**
+    - API key name = "<organization name> SCI S3 SCI key"
+    - API key = from above
+    - Click **Save**
+  - API key name = "<organization name> SCI S3 key"
   - Click **Save**
-- API key name = "<organization name> SCI S3 key"
-- Click **Save**
 
 ### 3. Configure and export locations (Envizi)
 
@@ -39,12 +39,12 @@ Configure Envizi Locations per client requirement ensuring they define a unique 
 
 Location identifiers may be different in Envizi-SCI and Envizi.  Locations must be mapping by loading a CSV into Envizi-SCI.  Location mapping must be done before exporting data to Envizi.  
 
-- **Prepare a CSV file with two columns**
- - locationIdentifier = list of all Envizi-SCI location identifiers
- - secondaryIdentifier = corresponding Envizi location references
+- **Prepare a CSV file with two columns** 
+  - locationIdentifier = list of all Envizi-SCI location identifiers
+  - secondaryIdentifier = corresponding Envizi location references
 - Navigate to **Job Management** → **New Job** → **Import Data** → click **Next**
- - Click **Add file**
- - Choose your CSV from your computer
- - Object type = Location
- - Click **Next**
+  - Click **Add file**
+  - Choose your CSV from your computer
+  - Object type = Location
+  - Click **Next**
 

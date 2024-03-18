@@ -42,6 +42,7 @@ Location identifiers may be different in Envizi-SCI and Envizi.  Locations must 
 - **Prepare a CSV file with two columns** 
   - locationIdentifier = list of all Envizi-SCI location identifiers
   - secondaryIdentifier = corresponding Envizi location references
+  - See a [sample location mapping CSV file](https://raw.githubusercontent.com/IBM/envizi-supply-chain/main/Location_ID_Mapping.csv)
 - Navigate to **Job Management** → **New Job** → **Import Data** → click **Next**
   - Click **Add file**
   - Choose your CSV from your computer

@@ -6,7 +6,7 @@ Instructions for loading LightTree sample data to Envizi-SCI (no integration)
   - This is done by default during provisioning
 
 ## Steps
-1. Import CSV master data – type is as follows
+### 1. Import CSV master data – type is as follows
 - Catalog
 - Product
 - Location

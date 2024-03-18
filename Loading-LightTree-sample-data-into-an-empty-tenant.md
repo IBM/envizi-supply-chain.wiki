@@ -13,11 +13,11 @@ Instructions for loading LightTree sample data to Envizi-SCI (no integration)
 - Organization
 - Contact
 
-###2. Import CSV pcf files – type is ComplianceRecord
+### 2. Import CSV pcf files – type is ComplianceRecord
   1. Holloway - PCF Requests - Populated
   1. Litesource - PCF Requests - Populated
   1. McGrey - PCF Requests - Populated
-3. Import CSV orders and orderlines - type is as follows
+### 3. Import CSV orders and orderlines - type is as follows
   1. Orderline
   2. Order
 4. Mark 3 suppliers as material

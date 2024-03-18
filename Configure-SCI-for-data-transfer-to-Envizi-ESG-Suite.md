@@ -1,0 +1,50 @@
+Instructions for a implementation Admin (Services, POC owner, Business partner) to configure Envizi-SCI to be able to send aggregated, location based spend and supplier data to an Envizi instance.
+
+## Pre-Requisites
+1. Envizi environment is provisioned with product ‘Supply Chain Intelligence’ (enabling account styles and SCI quick link button)
+1. Envizi-SCI environment is provisioned with location-based summary tab, export rule, and parameters for Organization ID and Organization Name. 
+1. You have administrator access to both systems.
+
+## Steps
+
+### 1. Create S3 data service (Envizi)
+- [Create Data Service in Envizi](https://knowledgebase.envizi.com/home/data-flow-automation-examples-ai-assist-and-sci)
+- [Create Pipeline in Envizi](https://knowledgebase.envizi.com/home/data-flow-automation-examples-ai-assist-and-sci)
+- [Capture S3 instance details](https://knowledgebase.envizi.com/home/provisioning-amazon-s3-cloud-storage-service-owned)
+- Record the Bucket region, Bucket name, File location (folder name), accessKeyId, secretKeyId
+
+### 2. Define the S3 integration (Envizi-SCI)
+- Navigate to Data Management → Cloud storage
+- Click Add storage bucket
+ - Name = Envizi bucket
+ - Select Type = Amazon Cloud Object Storage (AWS-S3)
+- Click Configure
+ - Bucket region = from above
+ - Bucket name = from above
+ - Select Bucket location endpoint = https://s3.amazonaws.com
+ - Bucket access key Id = from above
+ - Default file location = from above
+ - Click on Click here to upload or update an API key
+  - API key name = “<organization name> SCI S3 SCI key”
+  - API key = from above
+  - Click Save
+- API key name = “<organization name> SCI S3 key”
+- Click Save
+
+### 3. Configure and export locations (Envizi)
+
+Configure Envizi Locations per client requirement ensuring they define a unique Location Reference as this will be used by SCI for location identification.  Create the ‘Extract for Locations’ report.
+
+### 4. Configure location mapping (Envizi-SCI)
+
+Location identifiers may be different in Envizi-SCI and Envizi.  Locations must be mapping by loading a CSV into Envizi-SCI.  Location mapping must be done before exporting data to Envizi.  
+
+- Prepare a CSV file with two columns
+ - locationIdentifier = list of all Envizi-SCI location identifiers
+ - secondaryIdentifier = corresponding Envizi location references
+- Navigate to Job Management → New Job → Import Data → click Next
+ - Click Add file
+ - Choose your CSV from your computer
+ - Object type = Location
+ - Click Next
+

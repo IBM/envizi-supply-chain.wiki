@@ -1,4 +1,4 @@
-Instructions for loading LightTree sample data to Envizi-SCI
+These instructions will show you how to load an empty tenant with the sample LightTree to re-create a standard demo environment.  The supplied CSV files may be modified to create a custom user experience.
 
 ## Pre-requisites
 - Tenant is provisioned with Emissions Management bundle

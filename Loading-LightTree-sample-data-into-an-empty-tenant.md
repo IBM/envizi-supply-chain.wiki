@@ -19,8 +19,8 @@ Instructions for loading LightTree sample data to Envizi-SCI (no integration)
 - McGrey - PCF Requests - Populated
 
 ### 3. Import CSV orders and orderlines - type is as follows
-1. Orderline
-2. Order
+- Orderline
+- Order
 
 ### 4. Mark 3 suppliers as material
 - Supplier engagement, first tab

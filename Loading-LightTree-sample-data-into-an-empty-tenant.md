@@ -3,7 +3,7 @@ Instructions for loading LightTree sample data to Envizi-SCI (no integration)
 ## Pre-requisites
 - Tenant is provisioned with Emissions Management bundle
 - Bundle includes data upload for Factor, FactorGroup, and Factor provider organization
- - This is done by default during provisioning
+  - This is done by default during provisioning
 
 ## Steps
 1. Import CSV master data – type is as follows

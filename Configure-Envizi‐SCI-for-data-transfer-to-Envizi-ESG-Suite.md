@@ -11,7 +11,7 @@ Instructions for a implementation Admin (Services, POC owner, Business partner) 
 - [Create Data Service in Envizi](https://knowledgebase.envizi.com/home/data-flow-automation-examples-ai-assist-and-sci)
 - [Create Pipeline in Envizi](https://knowledgebase.envizi.com/home/data-flow-automation-examples-ai-assist-and-sci)
 - [Capture S3 instance details](https://knowledgebase.envizi.com/home/provisioning-amazon-s3-cloud-storage-service-owned)
-- Record the Bucket region, Bucket name, File location (folder name), accessKeyId, secretKeyId
+  - Record the Bucket region, Bucket name, Folder name, Access Key, Secret Access Key
 
 ### 2. Define the S3 integration (Envizi-SCI)
 - Navigate to **Data Management → Cloud storage**
@@ -19,14 +19,14 @@ Instructions for a implementation Admin (Services, POC owner, Business partner) 
   - Name = Envizi bucket
   - Select Type = **Amazon Cloud Object Storage (AWS-S3)**
 - Click Configure
-  - Bucket region = from above
-  - Bucket name = from above
+  - Bucket region = Bucket region from step 2
+  - Bucket name = Bucket name from step 2
   - Select Bucket location endpoint = https://s3.amazonaws.com
-  - Bucket access key Id = from above
-  - Default file location = from above
+  - Bucket access key Id = Access Key from step 2
+  - Default file location = Folder name from step 2
   - Click on **Click here to upload or update an API key**
     - API key name = "<organization name> SCI S3 SCI key"
-    - API key = from above
+    - API key = Secret Access Key from above
     - Click **Save**
   - API key name = "<organization name> SCI S3 key"
   - Click **Save**

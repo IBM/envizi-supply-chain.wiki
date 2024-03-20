@@ -9,4 +9,6 @@ Welcome to the Envizi Supply Chain developer wiki
 * [Creating the LightTree demo scenario from an empty instance](Creating-the-LightTree-demo-scenario-from-an-empty-instance)
 
 ## Tutorials and samples
-* [Replacing a subset of spend factors]
+* [Replacing a subset of spend factors](Replacing-a-subset-of-spend-factors)
+* [Using average factors](Using-average-factors)
+

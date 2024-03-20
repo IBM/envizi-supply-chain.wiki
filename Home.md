@@ -1,14 +1,12 @@
 Welcome to the Envizi Supply Chain developer wiki
 
-## Data model
-* [Data dictionary](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20data%20dictionary.xlsx)
-* [CSV import data model](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20CSV%20data%20model.xlsx)
-* [Sample CSV data for import](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/Sample%20data%20v2.zip)
-* [Sample JSON data for import](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/json%20payloads.zip)
+## Technical topics
+* [Data model introduction](Data-model-introduction)
+* [Envizi-SCI data dictionary](https://github.com/IBM/envizi-supply-chain/raw/main/Envizi-SCI%20Data%20Dictionary.xlsx)
 
-## Sample data sets
+## Demo and POC tips and tricks
+* [Configure Envizi‐SCI for data transfer to Envizi ESG Suite](Configure-Envizi‐SCI-for-data-transfer-to-Envizi-ESG-Suite)
+* [Creating the LightTree demo scenario from an empty instance](Creating-the-LightTree-demo-scenario-from-an-empty-instance)
 
-
-## Related topics
- - [Solution guide](https://github.com/IBM/intelligence-suite/wiki)
-   An implementation guide for application developers and administrators
+## Tutorials and samples
+* [Replacing a subset of spend factors]

@@ -8,8 +8,8 @@ Instructions for a implementation Admin (Services, POC owner, Business partner) 
 ## Steps
 
 ### 1. Create S3 data service (Envizi)
-- [Create Data Service in Envizi](https://knowledgebase.envizi.com/home/data-flow-automation-examples-ai-assist-and-sci)
 - [Create Pipeline in Envizi](https://knowledgebase.envizi.com/home/data-flow-automation-examples-ai-assist-and-sci)
+- [Create Data Service in Envizi](https://knowledgebase.envizi.com/home/data-flow-automation-examples-ai-assist-and-sci)
 - [Capture S3 instance details](https://knowledgebase.envizi.com/home/provisioning-amazon-s3-cloud-storage-service-owned)
   - Record the Bucket region, Bucket name, Folder name, Access Key, Secret Access Key
 

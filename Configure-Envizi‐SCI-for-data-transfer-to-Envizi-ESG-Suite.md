@@ -1,8 +1,10 @@
 Instructions for a implementation Admin (Services, POC owner, Business partner) to configure Envizi-SCI to be able to send aggregated, location based spend and supplier data to an Envizi instance.
 
 ## Prerequisites
-1. Envizi environment is provisioned with product ‘Supply Chain Intelligence’ (enabling account styles and SCI quick link button).  These steps should be done by default during provisioning.
-1. Envizi-SCI environment is provisioned with location-based summary tab, properly configured export button, and parameters for Organization ID and Organization Name. These steps should happen by default during provisioning). 
+These steps are performed by default during provisioning.
+
+1. Envizi environment is provisioned with product ‘Supply Chain Intelligence’ (enabling account styles and SCI quick link button).
+1. Envizi-SCI environment is provisioned with location-based summary tab, properly configured export button, and parameters for Organization ID and Organization Name.
 1. You have administrator access to both systems.
 
 ## Steps

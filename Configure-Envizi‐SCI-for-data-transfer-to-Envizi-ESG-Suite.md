@@ -21,14 +21,14 @@ These steps are performed by default during provisioning.
   - Name = Envizi bucket
   - Select Type = **Amazon Cloud Object Storage (AWS-S3)**
 - Click Configure
-  - Bucket region = Bucket region from step 2
-  - Bucket name = Bucket name from step 2
+  - Bucket region = Bucket region from step 1 above
+  - Bucket name = Bucket name from step 1 above
   - Select Bucket location endpoint = https://s3.amazonaws.com
-  - Bucket access key Id = Access Key from step 2
-  - Default file location = Folder name from step 2
+  - Bucket access key Id = Access Key from step 1 above
+  - Default file location = Folder name from step 1 above
   - Click on **Click here to upload or update an API key**
     - API key name = "<organization name> SCI S3 SCI key"
-    - API key = Secret Access Key from above
+    - API key = Secret Access Key from 1 above
     - Click **Save**
   - API key name = "<organization name> SCI S3 key"
   - Click **Save**

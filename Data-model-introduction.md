@@ -1,3 +1,5 @@
+**<DRAFT - incomplete>**
+
 Envizi Supply Chain Intelligence is built on an IBM operational data processing system that uses a structured, normalized, canonical data model.  Envizi-SCI is a self-configuring system based on this canonical data model -- which means that when data is ingested in the correct formats, the user experiences and operational flows become available.  Envizi-SCI is also stream-processing based, which means that data is continuously ingested and made available.
 
 Envizi-SCI contains many admin-accessible utilities for browsing the schema, viewing samples, and more in the [Data management](https://www.app.ibm.com/envizisupplychain/manager/datamanager/home) section of the application.  This guide will help you as an administrator of the system to understand the structure of the data model and give you insight into how to best structure your data to populate all functionality.  Please refer to the [Envizi-SCI Data Model](https://github.com/IBM/envizi-supply-chain/raw/main/Envizi-SCI%20Data%20Dictionary.xlsx) for more detailed information.

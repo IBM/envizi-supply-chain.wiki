@@ -2,7 +2,7 @@ Not using the standard 20351 / 20208 / 20207 which were set up for the 3.1 use c
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/aa9e93a9-64e1-40a2-8419-acf1b211ad9b)
 
-###Step 1: Create an override
+### Step 1: Create an override
 
 In the tenant that you want to change account styles, navigate to:
 
@@ -14,7 +14,7 @@ Set the card ID to `ENVIZI_CARBON_SUMMARY_ORDER_LINES`
 
 Click ’Save”. You have now created an override in your tenant that you can change. At this point its functionally the same as the default version. If you decide you want to change to the default version, go to Card builder page and delete the `Envizi carbon summary order lines override` card – it will return to its default state.
 
-###Step 2: Change the account styles
+### Step 2: Change the account styles
 
 Click on the `</>` button next to the Save button to edit source.
 
@@ -23,7 +23,8 @@ Search for references to the account styles you want to override from the defaul
 
 ```20208 (Supplier-specific)
 20207 (Spend-based)
-20351 (Average data – not commonly used)```
+20351 (Average data – not commonly used)
+```
 
 Copy your changes back into Edit Source and click Save.
 
@@ -31,4 +32,5 @@ Copy your changes back into Edit Source and click Save.
 You can do the same thing for the date selector to make it go back more than 2 years on the summary tab - follow these steps but replace with ENVIZI_CARBON_SUMMARY_ORDER_LINES with ENVIZI_ESG_REPORTING_DASHBOARD
 The change I expect for that would be to increase the number of months here:
 
-for(let i=1;i<=24;i++)
+```for(let i=1;i<=24;i++)
+```

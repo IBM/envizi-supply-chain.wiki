@@ -7,6 +7,8 @@ Welcome to the Envizi Supply Chain developer wiki
 ## Demo and POC tips and tricks
 * [Configure Envizi‐SCI for data transfer to Envizi ESG Suite](Configure-Envizi‐SCI-for-data-transfer-to-Envizi-ESG-Suite)
 * [Creating the LightTree demo scenario from an empty instance](Creating-the-LightTree-demo-scenario-from-an-empty-instance)
+* [Using custom account styles with Envizi‐SCI](Using-custom-account-styles-with-Envizi‐SCI)
+* [Reset the send request action](Reset-the-send-request-action)
 
 ## Tutorials and samples
 * [Replacing a subset of spend factors](Replacing-a-subset-of-spend-factors)

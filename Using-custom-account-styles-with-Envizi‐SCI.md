@@ -21,12 +21,13 @@ Click on the `</>` button next to the Save button to edit source.
 Click the copy button: in the top right to copy the source – this allows you to edit in an editor like VSCode that is easier to use
 Search for references to the account styles you want to override from the defaults and replace the values with the new ones.
 
-` 20208 (Supplier-specific)
+```
+20208 (Supplier-specific)
 20207 (Spend-based)
-20351 (Average data – not commonly used) `
+20351 (Average data – not commonly used)
+```
 
 Copy your changes back into Edit Source and click Save.
-
 
 You can do the same thing for the date selector to make it go back more than 2 years on the summary tab - follow these steps but replace with ENVIZI_CARBON_SUMMARY_ORDER_LINES with ENVIZI_ESG_REPORTING_DASHBOARD
 The change I expect for that would be to increase the number of months here:

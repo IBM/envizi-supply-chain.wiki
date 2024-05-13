@@ -21,9 +21,9 @@ Click on the `</>` button next to the Save button to edit source.
 Click the copy button: in the top right to copy the source – this allows you to edit in an editor like VSCode that is easier to use
 Search for references to the account styles you want to override from the defaults and replace the values with the new ones.
 
-``` 20208 (Supplier-specific)
+` 20208 (Supplier-specific)
 20207 (Spend-based)
-20351 (Average data – not commonly used) ```
+20351 (Average data – not commonly used) `
 
 Copy your changes back into Edit Source and click Save.
 

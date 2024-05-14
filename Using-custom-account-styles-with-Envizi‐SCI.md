@@ -29,7 +29,14 @@ Search for references to the account styles you want to override from the defaul
 
 Copy your changes back into Edit Source and click Save.
 
-You can do the same thing for the date selector to make it go back more than 2 years on the summary tab - follow these steps but replace with ENVIZI_CARBON_SUMMARY_ORDER_LINES with ENVIZI_ESG_REPORTING_DASHBOARD
+You can do the same thing for the date selector to make it go back more than 2 years on the summary tab - follow these steps but replace with ENVIZI_CARBON_SUMMARY_ORDER_LINES with MONTH_SELECTOR
+
+(https://www.app.ibm.com/envizisupplychain/appbuilder/pages?cuiURL=%2Fbuilders%2Fpages%2Fcards%2Fnew%3Faction%3Dcopy%26tabIndex%3Dfirst%26navigatedFrom%3Dbuilders%252Fpages%252Fpreview%26templateId%3DSUPPLIER_SPEND%26widgetDefinitionId%3DMONTH_SELECTOR)
+
 The change I expect for that would be to increase the number of months here:
+
+
+
+
 
 ``` for(let i=1;i<=24;i++) ```

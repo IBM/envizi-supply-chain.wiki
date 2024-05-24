@@ -9,6 +9,7 @@ Welcome to the Envizi Supply Chain developer wiki
 * [Creating the LightTree demo scenario from an empty instance](Creating-the-LightTree-demo-scenario-from-an-empty-instance)
 * [Using custom account styles with Envizi‐SCI](Using-custom-account-styles-with-Envizi‐SCI)
 * [Reset the send request action](Reset-the-send-request-action)
+* [Changing supplier materiality to physical units](Changing-supplier-materiality-to-physical-units)
 
 ## Tutorials and samples
 * [Replacing a subset of spend factors](Replacing-a-subset-of-spend-factors)

@@ -2,6 +2,11 @@ The Envizi Supply Chain materiality page provides most views of supplier activit
 
 We will change these 4 cards starting with the list view.
 
+## Prerequisites
+
+If you are using standard LightTree data, weight may not be present.  You can import this (LightTree product with weight CSV) [ https://github.com/IBM/envizi-supply-chain/blob/main/tutorials/Changing%20supplier%20materiality%20to%20physical%20units/LightTree-product-with-measurements.csv] to any LightTree demo tenant to enable the views below.
+
+
 ## 1. Copy the first card
 
 1. Navigate to `Page builder`

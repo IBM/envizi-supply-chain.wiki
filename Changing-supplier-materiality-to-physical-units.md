@@ -1,6 +1,6 @@
 The Envizi Supply Chain materiality page provides most views of supplier activity by spend.  Some companies may prefer to see this view by physical units such as mass instead.  This tutorial shows you how you can create a custom version of the Materiality tab based on weight instead of spend.
 
-We will change these 4 cards starting with the list view.
+We will change the main 4 cards on the page, starting with the list view.
 
 ## Prerequisites
 

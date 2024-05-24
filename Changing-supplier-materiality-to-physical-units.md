@@ -17,17 +17,26 @@ Weight must be present on the Product object as `product.measurement`.  If you a
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/847308b1-f8ef-4a64-958c-14c399ac0a46)
 
-## 2. Modify the card query from spend to weight
+## 2. Change the card titles and column formats
+
+1. Select the first tab on the card editor.
+1. Before making any changes, note that the card ID is "HIGHEST_SPEND_SUPPLIERS-copy".  If you are modifying additional cards later, it will be important to take note of the original card ID.
+1. Change the card name to "Top suppliers by weight"
+1. Set the card ID to "HIGHEST_SPEND_SUPPLIERS"
+  - Note: Here we are intentionally setting your new card ID to be the same as the default version which causes it to override the default.
+1. On the second tab, change the 2nd column name to "Total weight"
+1. Change the Template to `Number`
+1. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
+1. Change the description if desired.
+
+## 3. Modify the query and transform from spend to weight
 
 1. On the 2nd tab, select Query 1 ... `Edit`
-2. Click on the `Code editor` tab, and `Prettify`
-3. In the first query `aggregationParams`, change `product.value` to `product.measurement`
-4. Make the same change in the second query
-
-## 3. Modify the transform
-
+1. Click on the `Code editor` tab, and `Prettify`
+1. In the first query `aggregationParams`, change `product.value` to `product.measurement`
+1. Make the same change in the second query
 1. Click on the `Transform` tab
-2. In the transform section, make these changes:
+1. In the transform section, make these changes:
 
 From
 ```
@@ -67,36 +76,11 @@ To
 }
 ```
 4. Click `Done`
+5. Click `Save`
 
-## 4. Modify the card query and transform from spend to weight
+## 4. Copy and modify the next 3 cards
 
-1. On the first tab, change the card name to "Top suppliers by weight"
-2. On the second tab, change the 2nd column name to "Total weight"
-3. Change the Template to `Number`
-4. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
-
-## 5. Make a copy of the Materiality page
-
-1. Navigate to `Page builder`
-2. Click on `Materiality`
-3. Click `Copy` in the upper right corner of the screen
-4. Click `Create`.  Leave the name `Materiality copy` for now.
-
-![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/acb57cce-de90-4110-9fae-2b3913380792)
-
-## 6. Insert the new card and remove the old
-
-1. Locate the existing `Top 10 suppliers by amount spent` 
-1. Click the kebab (three dot) icon and select `Delete`
-1. Under `My cards`, find your new card `Top 10 suppliers by purchased weight`
-1. Click the `+` button to add to the page
-1. Click the kebab (three dot) icon and select `Move`
-1. Use the arrow keys to place in correct position
-
-
-## 7. Copy and modify the next 3 cards
-
-1. Follow steps 1, 2, 3, 4, and 6 for the other 3 cards
+1. Follow steps 1-3 for the other 3 cards
 2. Note - the bar charts may have additional attributes to change.  This is left as a learning exercise for you!
 
-## 8. Replace the dashboard ??
+## 5. Test

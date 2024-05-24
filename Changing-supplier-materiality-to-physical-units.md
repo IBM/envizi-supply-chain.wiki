@@ -76,6 +76,11 @@ To
 
 1. Follow steps 1-3 for the other cards on the page
 2. Note - other cards may have slightly different attributes to change.  This is left as a learning exercise for you!
+  - Tip: On the meter chart, the text "Total supplier spend" can only be changed in Edit Source
+  - Tip: Transforms only need to be changed for the list views
 3. Make any additional changes by navigating to `Card builder` -> `My cards`
+4. If you make any mistakes and want to start over, just delete the card in Card builder and start over.
 
 ## 6. Test
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/aca499da-2c6e-4e2e-90e4-92ae369cf2e5)
+

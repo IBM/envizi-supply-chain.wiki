@@ -57,8 +57,11 @@ To
 ```
 "value": "{{ values[0].numValue }}",
 ```
+4. Click `Done`
 
 
-##3. Modify the card query and transform from spend to weight
+## 5. Modify the card query and transform from spend to weight
 
-1. Change the card name to "Top suppliers by weight"
+1. On the first tab, change the card name to "Top suppliers by weight"
+2. On the second tab, change the 2nd column name to "Total weight"
+3. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`

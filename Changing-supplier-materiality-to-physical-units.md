@@ -25,6 +25,8 @@ Before making any changes, first save this card as an override to the default by
   - Navigate to `Card builder`
   - Re-open the card you just saved
 
+Now you can proceed to customizing the card.
+
 1. Change the card name to `Top suppliers by weight`
 2. Change the description if desired.
 3. On the second tab, change the 2nd column name to `Total weight`

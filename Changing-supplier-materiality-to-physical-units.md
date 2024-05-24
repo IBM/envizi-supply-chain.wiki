@@ -40,7 +40,8 @@ From
 
 To
 ```
-"value": "{{ values[0].numValue }}",```
+"value": "{{ values[0].numValue }}",
+```
 
 From
 ```

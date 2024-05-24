@@ -20,13 +20,15 @@ Weight must be present on the Product object as `product.measurement`.  If you a
 ## 2. Change the card titles and column formats
 
 1. Select the first tab on the card editor.
-1. Before making any changes, note that the card ID is "HIGHEST_SPEND_SUPPLIERS-copy".  If you are modifying additional cards later, it will be important to take note of the original card ID.
-1. Change the card name to "Top suppliers by weight"
-1. Set the card ID to "HIGHEST_SPEND_SUPPLIERS" -- _Note: Here we are intentionally setting your new card ID to be the same as the default version which causes it to override the default._
-1. On the second tab, change the 2nd column name to "Total weight"
-1. Change the Template to `Number`
-1. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
-1. Change the description if desired.
+2. Before making any changes, note that the card ID is "HIGHEST_SPEND_SUPPLIERS-copy".  
+  - _If you are modifying additional cards later, it will be important to take note of the original card ID._
+3. Change the card name to "Top suppliers by weight"
+4. Set the card ID to "HIGHEST_SPEND_SUPPLIERS"
+  - _Note: Here we are intentionally setting your new card ID to be the same as the default version which causes it to override the default._
+5. On the second tab, change the 2nd column name to "Total weight"
+6. Change the Template to `Number`
+7. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
+8. Change the description if desired.
 
 ## 3. Modify the query and transform from spend to weight
 
@@ -57,7 +59,7 @@ To
 "value": "{{ this.data.topSuppliersByTotalSpend.aggregationResults.reduce(function(acc, val) { return acc + val.values[0].numValue; }, 0) }}",
 ```
 
-3. Verify the transform is working in `Transform result`
+7. Verify the transform is working in `Transform result`
 ```
 {
 	"totalCount": 0,
@@ -74,8 +76,8 @@ To
 	]
 }
 ```
-4. Click `Done`
-5. Click `Save`
+8. Click `Done`
+9. Click `Save`
 
 ## 4. Copy and modify the next 3 cards
 

@@ -7,7 +7,7 @@ We will change the main 4 cards on the page, starting with the list view.
 Weight must be present on the Product object as `product.measurement`.  If you are using a standard LightTree demo tenant, weight may not be in the data set and must be added.  This [LightTree product with weight CSV]( https://github.com/IBM/envizi-supply-chain/blob/main/tutorials/Changing%20supplier%20materiality%20to%20physical%20units/LightTree-product-with-measurements.csv) can be imported into to any LightTree demo tenant to enable the views below.
 
 
-## 1. Copy the first card
+## 1. Make a copy of the card
 
 1. Navigate to `Page builder`
 2. Click on `Materiality`
@@ -17,7 +17,7 @@ Weight must be present on the Product object as `product.measurement`.  If you a
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/847308b1-f8ef-4a64-958c-14c399ac0a46)
 
-## 2. Change the card titles and column formats
+## 2. Change the card title and columns
 
 1. Select the first tab on the card editor.
 2. Before making any changes, note that the card ID is `HIGHEST_SPEND_SUPPLIERS-copy`.
@@ -32,7 +32,7 @@ Weight must be present on the Product object as `product.measurement`.  If you a
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/751d99ca-0361-418b-9867-1d353d75db1c)
 
-## 3. Modify the query and transform from spend to weight
+## 3. Modify the query and transform
 
 1. On the 2nd tab, select Query 1 ... `Edit`
 1. Click on the `Code editor` tab, and `Prettify`

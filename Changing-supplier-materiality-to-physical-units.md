@@ -62,6 +62,7 @@ To
 ```
 
 7. Verify the transform is working in `Transform result`
+
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/0324ce39-547a-4081-bd9f-87e6a3e2d0c0)
 
 8. Click `Done`

@@ -30,6 +30,8 @@ Weight must be present on the Product object as `product.measurement`.  If you a
 7. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
 8. Change the description if desired.
 
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/751d99ca-0361-418b-9867-1d353d75db1c)
+
 ## 3. Modify the query and transform from spend to weight
 
 1. On the 2nd tab, select Query 1 ... `Edit`
@@ -60,22 +62,8 @@ To
 ```
 
 7. Verify the transform is working in `Transform result`
-```
-{
-	"totalCount": 0,
-	"results": [
-		{
-			"group": ".",
-			"isTotal": true,
-			"value": 0,
-			"percentOfTotal": "0%"
-		}
-	],
-	"organizationIdentifiers": [
-		"NO_ID_MATCHES"
-	]
-}
-```
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/0324ce39-547a-4081-bd9f-87e6a3e2d0c0)
+
 8. Click `Done`
 9. Click `Save`
 
@@ -83,5 +71,6 @@ To
 
 1. Follow steps 1-3 for the other 3 cards
 2. Note - the bar charts may have additional attributes to change.  This is left as a learning exercise for you!
+3. Make any additional changes by navigating to `Card builder` -> `My cards`
 
 ## 5. Test

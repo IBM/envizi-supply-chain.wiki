@@ -1,6 +1,6 @@
 The Envizi Supply Chain materiality page provides most views of supplier activity by spend.  Some companies may prefer to see this view by physical units such as mass instead.  This tutorial shows you how you can create a custom version of the Materiality tab based on weight instead of spend.
 
-We will change the main 4 cards on the page, starting with the list view.
+We will change the main 5 cards on the page, starting with the list view.
 
 ## Prerequisites
 
@@ -17,15 +17,16 @@ Weight must be present on the Product object as `product.measurement`.  If you a
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/847308b1-f8ef-4a64-958c-14c399ac0a46)
 
-## 2. Change the card title and columns
+## 2. Set this card to override the default
 
 Before making any changes, first save this card as an override to the default by following these steps:
-  - Change the card ID from `HIGHEST_SPEND_SUPPLIERS-copy` to `HIGHEST_SPEND_SUPPLIERS`
-  - Click `Save` and close the page by clicking `X`
-  - Navigate to `Card builder`
-  - Re-open the card you just saved
 
-Now you can proceed to customizing the card.
+1. Change the card ID from `HIGHEST_SPEND_SUPPLIERS-copy` to `HIGHEST_SPEND_SUPPLIERS`
+1. Click `Save` and close the page by clicking `X`
+1. Navigate to `Card builder`
+1. Re-open the card you just saved
+
+## 3. Customize the card title and columns
 
 1. Change the card name to `Top suppliers by weight`
 2. Change the description if desired.
@@ -36,7 +37,7 @@ Now you can proceed to customizing the card.
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/751d99ca-0361-418b-9867-1d353d75db1c)
 
-## 3. Modify the query and transform
+## 4. Modify the query and transform
 
 1. On the 2nd tab, select Query 1 ... `Edit`
 1. Click on the `Code editor` tab, and `Prettify`
@@ -69,13 +70,12 @@ To
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/0324ce39-547a-4081-bd9f-87e6a3e2d0c0)
 
-8. Click `Done`
-9. Click `Save`
+8. Click `Done` and `Save`
 
-## 4. Copy and modify the next 3 cards
+## 5. Copy and modify the other cards on the dashboard
 
 1. Follow steps 1-3 for the other cards on the page
 2. Note - other cards may have slightly different attributes to change.  This is left as a learning exercise for you!
 3. Make any additional changes by navigating to `Card builder` -> `My cards`
 
-## 5. Test
+## 6. Test

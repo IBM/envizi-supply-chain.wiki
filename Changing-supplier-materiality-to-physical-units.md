@@ -33,7 +33,9 @@ We will change these 4 cards starting with the list view.
 1. Click on the `Transform` tab
 2. In the transform section, make these changes
 From
-```"value": "{{ Intl.NumberFormat('en-US', { style: 'currency',currency: 'USD' , maximumFractionDigits:0 }).format(values[0].numValue)}}",` 
+```
+"value": "{{ Intl.NumberFormat('en-US', { style: 'currency',currency: 'USD' , maximumFractionDigits:0 }).format(values[0].numValue)}}",
+```
 To
 ```"value": "{{ values[0].numValue }}",```
 From

@@ -4,7 +4,7 @@ We will change these 4 cards starting with the list view.
 
 ## Prerequisites
 
-If you are using standard LightTree data, weight may not be present.  You can import this [LightTree product with weight CSV]( https://github.com/IBM/envizi-supply-chain/blob/main/tutorials/Changing%20supplier%20materiality%20to%20physical%20units/LightTree-product-with-measurements.csv) to any LightTree demo tenant to enable the views below.
+Weight must be present on the Product object as `product.measurement`.  If you are using a standard LightTree demo tenant, weight may not be in the data set and must be added.  This [LightTree product with weight CSV]( https://github.com/IBM/envizi-supply-chain/blob/main/tutorials/Changing%20supplier%20materiality%20to%20physical%20units/LightTree-product-with-measurements.csv) can be imported into to any LightTree demo tenant to enable the views below.
 
 
 ## 1. Copy the first card

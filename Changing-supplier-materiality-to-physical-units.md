@@ -71,7 +71,7 @@ To
 ## 4. Copy and modify the next 3 cards
 
 1. Follow steps 1-3 for the other cards on the page
-2. Note - the bar charts may have additional attributes to change.  This is left as a learning exercise for you!
+2. Note - other cards may have slightly different attributes to change.  This is left as a learning exercise for you!
 3. Make any additional changes by navigating to `Card builder` -> `My cards`
 
 ## 5. Test

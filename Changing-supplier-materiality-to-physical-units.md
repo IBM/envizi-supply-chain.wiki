@@ -20,12 +20,12 @@ Weight must be present on the Product object as `product.measurement`.  If you a
 ## 2. Change the card titles and column formats
 
 1. Select the first tab on the card editor.
-2. Before making any changes, note that the card ID is "HIGHEST_SPEND_SUPPLIERS-copy".  
+2. Before making any changes, note that the card ID is `HIGHEST_SPEND_SUPPLIERS-copy`.
   - _If you are modifying additional cards later, it will be important to take note of the original card ID._
-3. Change the card name to "Top suppliers by weight"
-4. Set the card ID to "HIGHEST_SPEND_SUPPLIERS"
+3. Change the card name to `Top suppliers by weight`
+4. Set the card ID to `HIGHEST_SPEND_SUPPLIERS`
   - _Note: Here we are intentionally setting your new card ID to be the same as the default version which causes it to override the default._
-5. On the second tab, change the 2nd column name to "Total weight"
+5. On the second tab, change the 2nd column name to `Total weight`
 6. Change the Template to `Number`
 7. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
 8. Change the description if desired.

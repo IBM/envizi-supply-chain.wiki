@@ -27,8 +27,9 @@ Weight must be present on the Product object as `product.measurement`.  If you a
   - _Note: Here we are intentionally setting your new card ID to be the same as the default version which causes it to override the default._
 5. On the second tab, change the 2nd column name to `Total weight`
 6. Change the Template to `Number`
-7. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
-8. Change the description if desired.
+7. Change the 3rd column name to `Percent of all purchased weight`
+8. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
+9. Change the description if desired.
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/751d99ca-0361-418b-9867-1d353d75db1c)
 

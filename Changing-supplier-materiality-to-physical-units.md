@@ -30,7 +30,7 @@ Before making any changes, first save this card as an override to the default by
 
 1. Change the card name to `Top suppliers by weight`
 2. Change the description if desired.
-3. On the second tab, change the 2nd column name to `Total weight`
+3. On the second tab, change the 2nd column name to `Total weight (KG)`
 4. Change the Template to `Number`
 5. Change the 3rd column name to `Percent of overall total`
 6. On the third tab, under `Header`, change the card title to `Top 10 suppliers by purchased weight`
@@ -82,5 +82,6 @@ To
 4. If you make any mistakes and want to start over, just delete the card in Card builder and start over.
 
 ## 6. Test
-![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/aca499da-2c6e-4e2e-90e4-92ae369cf2e5)
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/9b7d51f4-5d7e-4af5-b0e2-dd8340330d9a)
+
 

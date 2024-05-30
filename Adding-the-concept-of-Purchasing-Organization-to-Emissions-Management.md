@@ -4,6 +4,36 @@
 
 Some companies may choose to model their purchased goods and services data with internal Purchasing Organization information to represent a one-or-more level hierarchy of internal subsidiaries or organizations.  This tutorial will show you how this can be accomplished, by extending the existing LightTree demo data set and making modifications to the Emissions Management dashboard.
 
+** Part 1 - Data modeling **
+
+There are two primary ways to model the concept of a purchasing organization, depending on the customer needs:
+
+*** Option 1. Customer has a single list of purchasing organizations and wants to filter or categorize on this list only
+
+For example, the customer has Org1, Org2, Org3, and Org4, and would want these 4 items in a filter or as bars on a chart.  In this case, the data would be set up with `Order.buyer` = `Org1`, etc.  These would be the steps needeed:
+
+1. Create Organization objects for each purchasing organization, with `orgType = OPERATIONS`
+2. For each `Order`, set `Order.buyer` to the OrganizationIdentifier.
+
+*** Option 2. Customer has many detailed level purchasing organizations (purchase codes), and wants to filter or categorize on a hierarchy of those organizations.
+
+In this more advanced case, we will add the concept of a `Catalog` object and use the following fields on Organization to represent an organization hierarchy:
+
+- `Organization.category1`
+- `Organization.category2`
+- `Organization.category3`
+- `Organization.category4`
+
+These steps would be needed for data preparation:
+
+1. Create `Catalog` objects representing all of the values in the hierarchy, with `catalogType` = `OPERATIONS` and `levelType` = `CATEGORY1` or `CATEGORY2`, etc.
+2. Create Organization objects for each purchasing organization, with `orgType = OPERATIONS`
+3. For each Organization, set the 'category1.code', 'category2.code', etc to the values in the Catalog object.
+4. For each `Order`, set `Order.buyer` to the OrganizationIdentifier.
+
+
+
+
 ** Part 1 - Prepare data
 
 To enable a purchasing organization, we need to prepare data in 3 steps:

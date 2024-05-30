@@ -31,13 +31,12 @@ These steps would be needed for data preparation:
 3. For each Organization, set the 'category1.code', 'category2.code', etc to the values in the Catalog object.
 4. For each `Order`, set `Order.buyer` to the OrganizationIdentifier.
 
+## Part 2 - Prepare data
 
+For the purposes of this tutorial, we will modify the screens for the simpler Option 1 above, but we provide a sample set of data here which does show an example data set for both options:  ******
 
+Here are some screen shot samples depicting how the data was prepared.  
 
-** Part 1 - Prepare data
+Ten purchasing organizations:
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/9a076530-2627-425f-a7ec-a67bfa547968)
 
-To enable a purchasing organization, we need to prepare data in 3 steps:
-
-1. Define the  Create the orga order.buyer will be modeled as an operational organization at the lowest level of granularity (a purchasing code for example)
-The fine-grained organizations can then have several levels of category / catalog attributes which can be selected
-The concept here is very similar to the 4 catalog codes currently on product

@@ -165,7 +165,7 @@ There is no builder method for adding a content switcher, so we will do it in th
 ```
 3. Save and click "X" to close
 
-![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/56c0670a-1b19-4cae-911c-7be5f3da9825)
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/5329de8a-a49a-4ab7-af33-e17f9dcfda88)
 
 # Part 4 - Add Purchasing organization to the page filters
 

@@ -53,4 +53,6 @@ Orders referencing the 10 buying organizations:
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/6340b0e1-83ac-4901-b648-156550727a4e)
 
+## Part 3 - Add `Purchasing organization` to the content switcher
+
 

@@ -4,7 +4,7 @@
 
 Some companies may choose to model their purchased goods and services data with internal Purchasing Organization information to represent a one-or-more level hierarchy of internal subsidiaries or organizations.  This tutorial will show you how this can be accomplished, by extending the existing LightTree demo data set and making modifications to the Emissions Management dashboard.
 
-## Part 1 - Data modeling
+# Part 1 - Data modeling
 
 There are two primary ways to model the concept of a purchasing organization, depending on the customer needs:
 
@@ -31,7 +31,7 @@ These steps would be needed for data preparation:
 3. For each Organization, set the 'category1.code', 'category2.code', etc and the types to the values in the Catalog object.
 4. For each `Order`, set `Order.buyer` to the OrganizationIdentifier.
 
-## Part 2 - Prepare and load data
+# Part 2 - Prepare and load data
 
 For the purposes of this tutorial, we will modify the screens for the simpler Option 1 above, but we provide a sample set of data here which does show an example data set for both options:
 
@@ -53,14 +53,14 @@ Orders referencing the 10 buying organizations:
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/6340b0e1-83ac-4901-b648-156550727a4e)
 
-## Part 3 - Add Purchasing organization to the content switcher
+# Part 3 - Add Purchasing organization to the content switcher
 
-### 1. Copy and modify three cards from Supplier to Organization
+## 1. Copy and modify three cards from Supplier to Organization
 
 1. Go to `Page builder`
 2. Find and click on the `Emissions` page
 
-**Modify the donut chart**
+### Modify the donut chart
 
 1. Click on the 3 dots and select "Create a copy"
 2. Change the Card name to "Top emissions contributors (organization) donut"
@@ -81,7 +81,7 @@ Orders referencing the 10 buying organizations:
 6. Verify the chart looks good
 7. Save and click "X" to close
 
-**Modify the bar chart**
+### Modify the bar chart
 
 1. Click on the 3 dots and select "Create a copy"
 2. Change the Card name to "Top emissions contributors (organization) chart"
@@ -99,7 +99,7 @@ Orders referencing the 10 buying organizations:
 5. Verify the chart looks good
 6. Save and click "X" to close
 
-**Modify the list view**
+### Modify the list view
 
 1. Click on the 3 dots and select "Create a copy"
 2. Change the Card name to "Top emissions contributors (organization) table"
@@ -119,10 +119,10 @@ Orders referencing the 10 buying organizations:
   - `order.vendor.name` -> `order.buyer.name`
   - `order.vendor.location.country` -> `order.buyer.location.country`
 5. Change the first 2 column titles to "Purch org ID" and "Purch org name"
-5. Verify the chart looks good
-6. Save and click "X" to close
+6. Verify the chart looks good
+7. Save and click "X" to close
 
-### 2. Create a copy of the Emissions sub-section and add the 3 new cards
+## 2. Create a copy of the Emissions sub-section and add the 3 new cards
 
 1. Go to `Page builder`
 2. Find and click on the `Emissions supplier view` page
@@ -135,7 +135,7 @@ Orders referencing the 10 buying organizations:
 9. Move and resize as desired
 10. Save and click "X" to close
 
-### 3. Create a copy of the Emissions dashboard and save as an override
+## 3. Create a copy of the Emissions dashboard and save as an override
 
 1. Go to `Page builder`
 2. Find and click on the `Emissions` page
@@ -144,7 +144,7 @@ Orders referencing the 10 buying organizations:
 5. Set the ID = `MATERIAL_EMISSIONS_DASHBOARD` (this causes the override of the default)
 6. Click `Create`
 
-### 4. Add a new content tab for "Purchasing organization"
+## 4. Add a new content tab for "Purchasing organization"
 
 There is no builder method for adding a content switcher, so we will do it in the source view.
 
@@ -170,3 +170,6 @@ There is no builder method for adding a content switcher, so we will do it in th
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/56c0670a-1b19-4cae-911c-7be5f3da9825)
 
+# Part 4 - Add Purchasing organization to the page filters
+
+_coming soon_

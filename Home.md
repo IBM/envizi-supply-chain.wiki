@@ -15,4 +15,5 @@ Welcome to the Envizi Supply Chain developer wiki
 * [Replacing a subset of spend factors](Replacing-a-subset-of-spend-factors)
 * [Using average factors](Using-average-factors)
 * [Modeling Scope 3.1 and 3.2 data](Modeling-Scope-3.1-and-3.2-data)
+* [Adding Purchasing Organization to Emissions Management](Adding-Purchasing-Organization-to-Emissions-Management)
 

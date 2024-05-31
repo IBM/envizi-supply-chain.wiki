@@ -35,9 +35,9 @@ These steps would be needed for data preparation:
 
 For the purposes of this tutorial, we will modify the screens for the simpler Option 1 above, but we provide a sample set of data here which does show an example data set for both options:
 
-- [LightTree-orders-with-purchasing-organizations.csv](tutorials/Adding purchasing organization to Emissions Management/LightTree-orders-with-purchasing-organizations.csv)
-- [LightTree-organization-catalog.csv](tutorials/Adding purchasing organization to Emissions Management/LightTree-organization-catalog.csv)
-- [LightTree-purchasing-organizations.csv](tutorials/Adding purchasing organization to Emissions Management/LightTree-purchasing-organizations.csv)
+- [LightTree-orders-with-purchasing-organizations.csv](https://github.com/IBM/envizi-supply-chain/blob/main/tutorials/Adding purchasing organization to Emissions Management/LightTree-orders-with-purchasing-organizations.csv)
+- [LightTree-organization-catalog.csv](https://github.com/IBM/envizi-supply-chain/blob/main/tutorials/Adding purchasing organization to Emissions Management/LightTree-organization-catalog.csv)
+- [LightTree-purchasing-organizations.csv](https://github.com/IBM/envizi-supply-chain/blob/main/tutorials/Adding purchasing organization to Emissions Management/LightTree-purchasing-organizations.csv)
 
 Here are some screen shot samples depicting how the data was prepared.  
 

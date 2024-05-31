@@ -28,12 +28,16 @@ These steps would be needed for data preparation:
 
 1. Create `Catalog` objects representing all of the values in the hierarchy, with `catalogType` = `OPERATIONS` and `levelType` = `CATEGORY1` or `CATEGORY2`, etc.
 2. Create Organization objects for each purchasing organization, with `orgType = OPERATIONS`
-3. For each Organization, set the 'category1.code', 'category2.code', etc to the values in the Catalog object.
+3. For each Organization, set the 'category1.code', 'category2.code', etc and the types to the values in the Catalog object.
 4. For each `Order`, set `Order.buyer` to the OrganizationIdentifier.
 
 ## Part 2 - Prepare and load data
 
-For the purposes of this tutorial, we will modify the screens for the simpler Option 1 above, but we provide a sample set of data here which does show an example data set for both options:  ******
+For the purposes of this tutorial, we will modify the screens for the simpler Option 1 above, but we provide a sample set of data here which does show an example data set for both options:
+
+- (LightTree-orders-with-purchasing-organizations.csv)[tutorials/Adding purchasing organization to Emissions Management/LightTree-orders-with-purchasing-organizations.csv]
+- tutorials/Adding purchasing organization to Emissions Management/LightTree-organization-catalog.csv
+- tutorials/Adding purchasing organization to Emissions Management/LightTree-purchasing-organizations.csv
 
 Here are some screen shot samples depicting how the data was prepared.  
 
@@ -46,5 +50,7 @@ Ten purchasing organizations referencing the category hierarchy:
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/0396adba-dd5e-4012-9a25-5f693c29fbfd)
 
 Orders referencing the 10 buying organizations:
+
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/6340b0e1-83ac-4901-b648-156550727a4e)
 
 

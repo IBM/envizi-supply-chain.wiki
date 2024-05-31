@@ -53,6 +53,120 @@ Orders referencing the 10 buying organizations:
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/6340b0e1-83ac-4901-b648-156550727a4e)
 
-## Part 3 - Add `Purchasing organization` to the content switcher
+## Part 3 - Add Purchasing organization to the content switcher
 
+### 1. Copy and modify three cards from Supplier to Organization
+
+1. Go to `Page builder`
+2. Find and click on the `Emissions` page
+
+**Modify the donut chart**
+
+1. Click on the 3 dots and select "Create a copy"
+2. Change the Card name to "Top emissions contributors (organization) donut"
+  - All query changes are done from the 2nd tab
+3. Modify `Query 1`
+  - `order.vendor.orgType` -> `order.buyer.orgType`
+  - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
+4. Modify `Query 2`
+  - `order.vendor.orgType` -> `order.buyer.orgType`
+  - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
+  - `order.vendor.organizationIdentifier` -> `order.buyer.organizationIdentifier`
+  - `order.vendor.id` -> `order.buyer.id`
+5. Modify `Query 3`
+  - `order.vendor.orgType` -> `order.buyer.orgType`
+  - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
+  - `order.vendor.organizationIdentifier` -> `order.buyer.organizationIdentifier`
+  - `order.vendor.id` -> `order.buyer.id`
+6. Verify the chart looks good
+7. Save and click "X" to close
+
+**Modify the bar chart**
+
+1. Click on the 3 dots and select "Create a copy"
+2. Change the Card name to "Top emissions contributors (organization) chart"
+  - All query changes are done from the 2nd tab
+3. Modify `Query 1`
+  - `order.vendor.orgType` -> `order.buyer.orgType`
+  - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
+  - `order.vendor.organizationIdentifier` -> `order.buyer.organizationIdentifier`
+  - `order.vendor.id` -> `order.buyer.id`
+4. Modify `Query 3`
+  - `order.vendor.orgType` -> `order.buyer.orgType`
+  - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
+  - `order.vendor.organizationIdentifier` -> `order.buyer.organizationIdentifier`
+  - `order.vendor.id` -> `order.buyer.id`
+5. Verify the chart looks good
+6. Save and click "X" to close
+
+**Modify the list view**
+
+1. Click on the 3 dots and select "Create a copy"
+2. Change the Card name to "Top emissions contributors (organization) table"
+  - All query changes are done from the 2nd tab
+3. Modify `Query 2`
+  - `order.vendor.orgType` -> `order.buyer.orgType`
+  - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
+  - `order.vendor.id` -> `order.buyer.id`
+4. Modify `Get details`
+  - `order.vendor.id` -> `order.buyer.id`
+  - `order.vendor.id` -> `order.buyer.id`
+  - `order.vendor.id` -> `order.buyer.id`
+  - `order.vendor.orgType` -> `order.buyer.orgType`
+  - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
+  - `order.vendor.organizationIdentifier` -> `order.buyer.organizationIdentifier`
+  - `order.vendor.id` -> `order.buyer.id`
+  - `order.vendor.name` -> `order.buyer.name`
+  - `order.vendor.location.country` -> `order.buyer.location.country`
+5. Change the first 2 column titles to "Purch org ID" and "Purch org name"
+5. Verify the chart looks good
+6. Save and click "X" to close
+
+### 2. Create a copy of the Emissions sub-section and add the 3 new cards
+
+1. Go to `Page builder`
+2. Find and click on the `Emissions supplier view` page
+3. Click "Copy"
+4. Change the name to `Emissions organization view`
+5. Take note that the ID of this page is `emissionsOrganizationView`
+6. Click `Create`
+7. Delete the 3 cards on the page by clicking the 3-dots and selecting "Delete"
+8. Add your 3 new cards from "My Cards"
+9. Move and resize as desired
+10. Save and click "X" to close
+
+### 3. Create a copy of the Emissions dashboard and save as an override
+
+1. Go to `Page builder`
+2. Find and click on the `Emissions` page
+3. Click "Copy"
+4. Set the Name = `Emissions`
+5. Set the ID = `MATERIAL_EMISSIONS_DASHBOARD` (this causes the override of the default)
+6. Click `Create`
+
+### 4. Add a new content tab for "Purchasing organization"
+
+There is no builder method for adding a content switcher, so we will do it in the source view.
+
+1. Click on `</>` near the top of the page to open the source view
+2. Add these properties to the parameters JSON object
+
+```
+{
+    "name": "elements[0].items[4].label",
+    "metaInformation": "layoutOption",
+    "values": [
+        "Purchasing organization"
+    ]
+}, {
+    "name": "elements[0].items[4].id",
+    "metaInformation": "layoutOption",
+    "values": [
+        "emissionsOrganizationView"
+    ]
+}
+```
+3. Save and click "X" to close
+
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/56c0670a-1b19-4cae-911c-7be5f3da9825)
 

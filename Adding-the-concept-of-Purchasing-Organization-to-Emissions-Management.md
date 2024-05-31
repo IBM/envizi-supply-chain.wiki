@@ -31,12 +31,15 @@ These steps would be needed for data preparation:
 3. For each Organization, set the 'category1.code', 'category2.code', etc to the values in the Catalog object.
 4. For each `Order`, set `Order.buyer` to the OrganizationIdentifier.
 
-## Part 2 - Prepare data
+## Part 2 - Prepare and load data
 
 For the purposes of this tutorial, we will modify the screens for the simpler Option 1 above, but we provide a sample set of data here which does show an example data set for both options:  ******
 
 Here are some screen shot samples depicting how the data was prepared.  
 
 Ten purchasing organizations:
+
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/9a076530-2627-425f-a7ec-a67bfa547968)
+
+
 

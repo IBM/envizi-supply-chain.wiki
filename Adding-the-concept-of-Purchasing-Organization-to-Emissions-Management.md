@@ -109,13 +109,10 @@ Orders referencing the 10 buying organizations:
   - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
   - `order.vendor.id` -> `order.buyer.id`
 4. Modify `Get details`
-  - `order.vendor.id` -> `order.buyer.id`
-  - `order.vendor.id` -> `order.buyer.id`
-  - `order.vendor.id` -> `order.buyer.id`
+  - `order.vendor.id` -> `order.buyer.id` (all instances)
   - `order.vendor.orgType` -> `order.buyer.orgType`
   - `VALUE: "SUPPLIER"` -> `VALUE: "OPERATIONS"`
   - `order.vendor.organizationIdentifier` -> `order.buyer.organizationIdentifier`
-  - `order.vendor.id` -> `order.buyer.id`
   - `order.vendor.name` -> `order.buyer.name`
   - `order.vendor.location.country` -> `order.buyer.location.country`
 5. Change the first 2 column titles to "Purch org ID" and "Purch org name"

@@ -37,9 +37,14 @@ For the purposes of this tutorial, we will modify the screens for the simpler Op
 
 Here are some screen shot samples depicting how the data was prepared.  
 
-Ten purchasing organizations:
+Example of a 2-level organization hierarchy:
 
-![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/9a076530-2627-425f-a7ec-a67bfa547968)
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/cb293fb5-504b-4eaa-be4b-f7384c143b2d)
 
+Ten purchasing organizations referencing the category hierarchy:
+
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/0396adba-dd5e-4012-9a25-5f693c29fbfd)
+
+Orders referencing the 10 buying organizations:
 
 

@@ -167,3 +167,125 @@ There is no builder method for adding a content switcher, so we will do it in th
 3. Save and click "X" to close
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/5329de8a-a49a-4ab7-af33-e17f9dcfda88)
+
+# Part 4 - Add and respond to new filter categories
+
+##  Adding new filter categories
+1. Override filter on dashboard by creating a new card of type filter and giving it the id of “MATERIAL_EMISSIONS_FILTER_V2”. Then, click on the <> in the top right corner and add the following devConfigurations then hit Save .
+
+2. Open up the query and go to Code editor, add your queries for getting the values for the new categories. For CorporateLevelOne and CorporateLevelTwo, you can use the following:
+
+<details>
+
+```
+  CorporateLevelOne: businessObjects(
+    simpleFilter: {type: Catalog, tenantId: $tenantId, fieldNameForDistinctValues: "name"}
+    advancedFilter: {AND: [{EQUALS: [{SELECT: "levelType"}, {VALUE: "CATEGORY1"}]}, {EQUALS: [{SELECT: "catalogType"}, {VALUE: "OPERATIONS"}]}]}
+    cursorParams: {first: 50, sort: {fieldPath: "name", order: ASC}}
+  ) {
+    totalCount
+  }
+  CorporateLevelTwo: businessObjects(
+    simpleFilter: {type: Catalog, tenantId: $tenantId, fieldNameForDistinctValues: "name"}
+    advancedFilter: {AND: [{EQUALS: [{SELECT: "levelType"}, {VALUE: "CATEGORY2"}]}, {EQUALS: [{SELECT: "catalogType"}, {VALUE: "OPERATIONS"}]}]}
+    cursorParams: {first: 50, sort: {fieldPath: "name", order: ASC}}
+  ) {
+    totalCount
+    edges {
+      object {
+        ... on Catalog {
+          id: name
+          name: name
+        }
+      }
+    }
+  }
+
+```
+
+</details>
+
+3. Then go to the “Transform” tab next to code editor,  add the following to the transformation: 
+
+```
+		{
+			"totalCount": "{{this.data.CorporateLevelOne.totalCount}}",
+			"results": {
+				"{{#each this.data.CorporateLevelOne.edges}}": {
+					"id": "{{this.object.id}}",
+					"name": "{{this.object.name}}"
+				}
+			}
+		},
+		{
+			"totalCount": "{{this.data.CorporateLevelTwo.totalCount}}",
+			"results": {
+				"{{#each this.data.CorporateLevelTwo.edges}}": {
+					"id": "{{this.object.id}}",
+					"name": "{{this.object.name}}"
+				}
+			}
+		}
+
+```
+
+Within the `data` array. 
+
+5. Hit Done then “Save”. 
+
+6. You should now see the new categories show up in builder preview. Because this card has been overwritten, your saved version should now show up on the dashboard. 
+
+## Have other cards respond to new filter category selections
+
+1. Override the card you want to respond to the new filter category (same process as overwriting filter card above - create new card of same type with the same id). For a list of cards and their respective ids, see the mappings below. 
+2. Then, edit the card’s query under Code editor.
+3. Make sure the card is being passed the filter as a query variable by adding something like
+ ` $corporateLevelOneFilter: BooleanExp = {CONSTANT_VALUE: true}, `
+  `$corporateLevelTwoFilter: BooleanExp = {CONSTANT_VALUE: true},`
+To the query variables (like how tenantId is passed next to the query name).
+4. Also update the query variables value in the bottom - make sure the names match. For example,
+
+<details>
+
+
+```
+
+  "corporateLevelOneFilter": {
+    "EQUALS_ANY": [
+      {
+        "SELECT": "order.buyer.category1.name",
+        "type": "STRING"
+      },
+      {
+        "VALUES": "{{ MATERIAL_EMISSIONS_DASHBOARD.appliedFilters.corporateLevelOne.ids }}",
+        "type": "STRING"
+      }
+    ]
+  },
+  "corporateLevelTwoFilter": {
+    "EQUALS_ANY": [
+      {
+        "SELECT": "order.buyer.category2.name",
+        "type": "STRING"
+      },
+      {
+        "VALUES": "{{ MATERIAL_EMISSIONS_DASHBOARD.appliedFilters.corporateLevelTwo.ids }}",
+        "type": "STRING"
+      }
+    ]
+  },
+
+```
+
+</details>
+
+Note that the VALUES structure is `<template id of the page>.appliedFitlers.<filter id>.ids`
+
+5. Use the filter expression in your query. Just like any other filter, you want to reference it to make sure the data is filtered correctly. For example, 
+`$corporateLevelOneFilter, $corporateLevelTwoFilter,`
+
+should be included in your advancedFilter at the same level as other filters. 
+
+Here is a full example of overrides for corporateLevelOne and corporateLevelTwo for cards of several different types. 
+
+

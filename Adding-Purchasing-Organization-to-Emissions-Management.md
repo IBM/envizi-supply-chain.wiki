@@ -652,8 +652,8 @@ Override of Total emissions kpi card that can respond to corporateLevelOne and c
 ```
 
 {
-  "id": "totalEmissionsKpiOverride",
-  "identifier": "totalEmissionsKpiOverride",
+  "id": "TOTAL_EMISSIONS_KPI",
+  "identifier": "TOTAL_EMISSIONS_KPI",
   "defaultLanguage": "en",
   "description": {
     "name": "TOTAL_EMISSIONS_KPI override",

@@ -1,6 +1,7 @@
 **_(1) As an Envizi-SCI user, I want to be able to see my emissions by Purchasing Organization in addition to the Suppler, Category, Location, and Source country views._**
 
 **_(2) As an Envizi-SCI user, I want to be able to filter my Emissions Management dashboard by Purchasing Organization._**
+(see [Adding new filters to Emissions Management](https://github.com/IBM/envizi-supply-chain/wiki/Adding-new-filters-to-Emissions-Management))
 
 Some companies may choose to model their purchased goods and services data with internal Purchasing Organization information to represent a one-or-more level hierarchy of internal subsidiaries or organizations.  This tutorial will show you how this can be accomplished, by extending the existing LightTree demo data set and making modifications to the Emissions Management dashboard.
 
@@ -166,7 +167,3 @@ There is no builder method for adding a content switcher, so we will do it in th
 3. Save and click "X" to close
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/5329de8a-a49a-4ab7-af33-e17f9dcfda88)
-
-# Part 4 - Add Purchasing organization to the page filters
-
-_coming soon_

@@ -15,6 +15,7 @@ Welcome to the Envizi Supply Chain developer wiki
 ## Tutorials and samples
 * [Changing supplier materiality to physical units](Changing-supplier-materiality-to-physical-units)
 * [Adding Purchasing Organization to Emissions Management](Adding-Purchasing-Organization-to-Emissions-Management)
+* [Adding new filters to Emissions Management](Adding-new-filters-to-Emissions-Management)
 * [Replacing a subset of spend factors](Replacing-a-subset-of-spend-factors) (coming soon)
 * [Using average factors](Using-average-factors) (coming soon)
 * [Modeling Scope 3.1 and 3.2 data](Modeling-Scope-3.1-and-3.2-data) (coming soon)

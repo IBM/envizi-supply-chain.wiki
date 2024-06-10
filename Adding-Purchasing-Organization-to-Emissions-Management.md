@@ -3304,3 +3304,106 @@ Override of stacked bar - top emissions contributors (supplier):
 ```
 
 </details>
+
+# Part 5 - Exporting data through job management
+In this example, the export file will be showing emissions and total spend data, along with a few other attributes for Orderlines of order.vendor.orgType SUPPLIER. 
+
+
+To export data:
+1. Go to Job management on the left navigation side
+2. Click “New job” 
+3. Select “Export data”
+4. Criteria type should be “Create new”
+5. Primary data object should be “Orderline”
+6. Select “Aggregated data that matches the follow criteria”
+7. Advanced filter selection would be above “Aggregation criteria” - change to whatever you want to select, for example, “order.vendor.orgType EQUALS SUPPLIER”
+8. Under aggregation criteria, paste your criteria. For example:
+
+<details>
+
+```
+
+{
+        "dimension": [
+            {
+                "fieldPath": "order.vendor.organizationIdentifier",
+                "type": "STRING"
+            },
+            {
+                "fieldPath": "order.vendor.name",
+                "type": "STRING"
+            },
+            {
+                "fieldPath": "order.vendor.location.country",
+                "type": "STRING"
+            },
+            {
+                "fieldPath": "order.vendor.orgType",
+                "type": "STRING"
+            },
+            {
+                "fieldPath": "product.valueCurrency",
+                "type": "STRING"
+            }
+        ],
+        "reduce": [
+            {
+                "expression": {
+                    "calculation": {
+                        "MULTIPLY": [
+                            {
+                                "SELECT": "quantity"
+                            },
+                            {
+                                "SELECT": "pcfComplianceRecord.score"
+                            }
+                        ]
+                    },
+                    "type": "STRING",
+                    "operator": "SUM"
+                },
+                "output": {
+                    "resultAlias": "emissions",
+                    "type": "STRING"
+                }
+            },
+            {
+                "expression": {
+                    "calculation": {
+                        "MULTIPLY": [
+                            {
+                                "SELECT": "quantity"
+                            },
+                            {
+                                "SELECT": "product.value"
+                            }
+                        ]
+                    },
+                    "type": "STRING",
+                    "operator": "SUM"
+                },
+                "output": {
+                    "resultAlias": "spends",
+                    "type": "STRING"
+                }
+            }
+        ]
+    }
+
+```
+
+</details>
+
+<img width="1205" alt="Screenshot 2024-06-10 at 10 33 15 AM" src="https://media.github.ibm.com/user/110770/files/7c99404d-6f58-43a1-be63-becf2dc166a7">
+
+9. Then hit “Result settings” - this is where the values for each column are configured
+10. Select attributes you want to show. For each value, you have to hit the + , add the name, then make sure that one is selected on Confirm. Here is an example attribute selection.
+<img width="1180" alt="Screenshot 2024-06-10 at 10 36 13 AM" src="https://media.github.ibm.com/user/110770/files/79a58c3a-317b-4f6e-bbe6-5a4144d88f48">
+
+
+11. Then hit Next to configure column names for each attribute you selected.  Make sure to hit Done next to the column when editing. Here are example column names.
+
+<img width="1212" alt="Screenshot 2024-06-10 at 10 38 49 AM" src="https://media.github.ibm.com/user/110770/files/621adbbc-4183-4ab6-8cb6-4c24ef941a86">
+12. Then add a file name and hit Next.
+13. Confirm the details then hit “Export”.
+14. You should then see the export in job management. Once completed, it can be downloaded.

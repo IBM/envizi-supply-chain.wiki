@@ -18,4 +18,8 @@ supplier.organizationIdentifier,complianceRecordType,status,creationDate,effecti
 Flexilux,SBTi_Target,Requested,2024-07-01T00:00:00Z,2024-07-01T00:00:00Z
 ```
 
+After loading the data into Job Manager, log into your portal either at https://lighttree.esg.ibm.com/ (for demo tenants) or https://demo.esg.ibm.com/ (for POC tenants) and you should see the SBTi form on the "Organization emissions" tab.
+
+![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/a934e67a-5745-4638-a177-3c02a5b3f94f)
+
 

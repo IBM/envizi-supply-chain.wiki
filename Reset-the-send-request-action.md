@@ -16,8 +16,8 @@ We can see based on the Status = "Requested" that these products have been sent 
 ### 2. Define the delete job and criteria
 - Under "Criteria type" select "Create new"
 - Primary data object = "SupplierComplianceRequirement"
-- Under Criteria editor, set `supplier.name` `Equals` `Glickman Lighting`
-- Remove the 2nd criteria (it's not needed)
+- Under Criteria editor, set the first criteria to `supplier.name` `Equals` `Glickman Lighting`
+- Under Criteria editor, set the second criteria to `complianceRecordType` `Equals` `PCF`
 
 ![image](https://github.com/IBM/envizi-supply-chain/assets/91155826/42d63470-b83e-49c8-b3a1-d6d487f1fc45)
 

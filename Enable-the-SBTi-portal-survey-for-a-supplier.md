@@ -1,0 +1,1 @@
+The Envizi-SCI survey form for SBTi status is being released in Preview pending full availability of programs.  In the meantime, you can follow these simple instructions to enable a SBTi survey to be present in portal for custom POC and demo needs.

@@ -18,7 +18,7 @@ Welcome to the Envizi Supply Chain developer wiki
 * [Using average factors](Using-average-factors) (coming soon)
 
 ## Supplier portal
-* [Setting supplier contact information]Setting-supplier-contact-information
+* [Setting supplier contact information](Setting-supplier-contact-information)
 
 ## Demo tips and tricks
 * [Creating the LightTree demo scenario from an empty instance](Creating-the-LightTree-demo-scenario-from-an-empty-instance)

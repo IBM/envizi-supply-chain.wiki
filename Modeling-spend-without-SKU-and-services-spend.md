@@ -1,11 +1,11 @@
 While modeling purchased goods with an established SKU is fairly straight forward in Envizi-SCI, its less obvious how to properly model purchases that do not have a proper SKU (which is especially common with purchased services).
 
 For example, consider if there are line items of purchases such as:
-  Electrical wiring - 12 hours @ $100/hr ($1200)
-  Electrical box installation - 4 hours @ $150/hr ($600)
-  Misc electrical parts ($600)
-  Electric boxes, 2x @ $250 ($500)
-  Total: $2900
+*  Electrical wiring - 12 hours @ $100/hr ($1200)
+*  Electrical box installation - 4 hours @ $150/hr ($600)
+*  Misc electrical parts ($600)
+*  Electric boxes, 2x @ $250 ($500)
+Total: $2900
 
 These may be all categorized similarly, but as there is no defined SKU for each of these line items (with a defined product value, etc) it may not be clear how to model this.
 

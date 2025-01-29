@@ -4,7 +4,7 @@ In technical terms, adding a new survey request to the portal is done by creatin
 
 ```
 complianceRecordType = "PCF"
-complianceRecordType = "Organization_Emissions"
+complianceRecordType = "Supplier_Emissions"
 complianceRecordType = "SBTi_Target"
 ```
 

@@ -47,6 +47,7 @@ Purpose | File | Data map
 Transaction   - Order Line | LightTree-transaction-Order   line-2023.csv | transactionDataOrderLine
 
 ### 6. Wait for all emissions to be calculated
+ - Depending on system load the time for this can vary.  But, there should be zero "Unaccounted for emissions" on the Emissions dashboard
 
 ### 7. Load PCFs
 Purpose | File | Data map

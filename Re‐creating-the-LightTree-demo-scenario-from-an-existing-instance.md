@@ -17,7 +17,7 @@ These instructions will show you how to refresh a tenant with the sample LightTr
 - ComplianceRecird
 - SupplierComplianceRequirement
 
-### 2. Load master data using data maps
+### 2. Load master data
 Purpose | File | Data map
 -- | -- | --
 Master -   Product | LightTree-master-Product.csv | masterDataProduct
@@ -25,28 +25,34 @@ Master - Supplier | LightTree-master-Supplier.csv | masterDataProductMapping
 Master - Purchasing organization | LightTree-master-Purchasing   organization.csv | masterDataPurchasingOrganization
 Master - Purchasing location | LightTree-master-Purchasing   location.csv | masterDataPurchasingLocation
 
-### 2. Import CSV pcf files – type is ComplianceRecord
-- Holloway - PCF Requests - Populated
-- Litesource - PCF Requests - Populated
-- McGrey - PCF Requests - Populated
+### 3. Load mapping and factor files
+Purpose | File | Data map
+-- | -- | --
+Custom   factor - Category | LightTree-custom-factor-Category.csv | customFactorCategory
+Master - Product mapping | LightTree-master-Product   mapping.csv | masterDataSupplier
 
-### 3. Import CSV orders and orderlines - type is as follows
-- Orderline
-- Order
+### 4. Load supplier requests and responses
+Purpose | File | Data map
+-- | -- | --
+Request   - PCF | LightTree-request-PCF.csv | supplierRequestPcf
+Request - Survey | LightTree-request-Survey.csv | supplierRequestSurvey
+Supplier - Emissions targets | LightTree-supplier-Emissions   targets.csv | supplierDataEmissionsTargets
+Supplier - Corporate emissions | LightTree-supplier-Corporate   emissions.csv | supplierDataCorporateEmissions
+Supplier - ESG survey | LightTree-supplier-ESG   survey.csv | supplierDataEsgSurvey
 
-### 4. Mark 3 suppliers as material
-- Supplier engagement, first tab
-- Click “Mark as material” for each of these 3 suppliers
-  - McGrey
-  - Holloway
-  - Litesource
+### 5. Load 2023 order lines
+Purpose | File | Data map
+-- | -- | --
+Transaction   - Order Line | LightTree-transaction-Order   line-2023.csv | transactionDataOrderLine
 
-### 5. Indicate that suppliers have been engaged
-- Go to Work Queues → “Suppliers prioritized for PCF data collection”
-  - For each supplier go to the resolution “Upload supplier PCF data”
-  - Click the “I have sent the request” button at the bottom of the screen
+### 6. Wait for all emissions to be calculated
 
-### 6. Wait for all data to load
-- Go to Emissions management tab
-- Select date range 1/1/2023-12/31/2024 
-- (ComplianceRecords are being created in the background via a rule)
+### 7. Load PCFs
+Purpose | File | Data map
+-- | -- | --
+Supplier   - PCF | LightTree-supplier-PCF.csv | supplierDataPcf
+
+### 8. Load 2024 order lines
+Purpose | File | Data map
+-- | -- | --
+Transaction   - Order Line | LightTree-transaction-Order   line.csv | transactionDataOrderLine

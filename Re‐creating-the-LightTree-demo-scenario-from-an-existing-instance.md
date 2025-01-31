@@ -6,7 +6,7 @@ These instructions will show you how to refresh a tenant with the sample LightTr
 
 ## Steps
 
-### 2. Delete data via Job Manager
+### 1. Delete data via Job Manager
 - Catalog
 - Product
 - Organization

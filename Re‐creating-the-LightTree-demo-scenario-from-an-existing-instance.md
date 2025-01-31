@@ -14,7 +14,7 @@ These instructions will show you how to refresh a tenant with the sample LightTr
 - Contact
 - Order
 - OrderLine
-- ComplianceRecird
+- ComplianceRecord
 - SupplierComplianceRequirement
 
 ### 2. Load master data

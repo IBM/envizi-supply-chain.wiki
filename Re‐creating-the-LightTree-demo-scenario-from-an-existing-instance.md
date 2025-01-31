@@ -10,6 +10,7 @@ These instructions will show you how to refresh a tenant with the sample LightTr
 - Catalog
 - Product
 - Organization
+  - Note: If you have prior LightTree data and have engaged organizations via the supplier portal, skip this step.
 - Location
 - Contact
 - Order

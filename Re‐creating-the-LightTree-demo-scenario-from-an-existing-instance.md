@@ -62,3 +62,5 @@ Supplier   - PCF | LightTree-supplier-PCF.csv | supplierDataPcf
 Purpose | File | Data map
 -- | -- | --
 Transaction   - Order Line | LightTree-transaction-Order   line.csv | transactionDataOrderLine
+
+Note:  Follow the order and orderLine split as mentioned above.

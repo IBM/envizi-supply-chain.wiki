@@ -46,6 +46,10 @@ Purpose | File | Data map
 -- | -- | --
 Transaction   - Order Line | LightTree-transaction-Order   line-2023.csv | transactionDataOrderLine
 
+Note: There is currently a gap in our calculation rules for hybrid and supplier-specific methods where orders must be loaded before order lines.  Do this by selecting the map and first loading order lines only, checking Job Manager to ensure they are complete, then load OrderLine only.
+
+![image](https://github.com/user-attachments/assets/8aa06167-ee35-419b-ab8f-e489704bed81)
+
 ### 6. Wait for all emissions to be calculated
  - Depending on system load the time for this can vary.  But, there should be zero "Unaccounted for emissions" on the Emissions dashboard
 

@@ -14,7 +14,7 @@ There are two main approaches to capturing category 1 and 2 separately depending
 2. Configure an additional Summary report tab for reporting additional categories (explained below)
 
 ***
-## Set up master data files to account for category 1 and category 2 (see below)
+## Set up master data files to account for category 1 and category 2
 
 ### Option 1 - Using purchasing organizations
 

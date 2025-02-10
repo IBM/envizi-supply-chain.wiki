@@ -10,7 +10,7 @@ Welcome to the Envizi Supply Chain developer wiki
 
 ## Modeling special use cases
 * [Modeling spend without SKU and services spend](Modeling-spend-without-SKU-and-services-spend)
-* [Modeling Scope 3.1 and 3.2 data](Modeling-Scope-3.1-and-3.2-data) (coming soon)
+* [Configuring for Scope 3 category 1 and category 2](Configuring-for-scope-3-category-1--and-category-2)
 
 ## Emissions and materiality
 * [Changing supplier materiality to physical units](Changing-supplier-materiality-to-physical-units)

@@ -1,9 +1,5 @@
 Welcome to the Envizi Supply Chain developer wiki
 
-## Technical topics
-* [Data model introduction](Data-model-introduction)
-* [How emissions are calculated in Envizi SCI and Working Period details](How-emissions-are-calculated-in-Envizi-SCI-and-Working-Period-details)
-
 ## Configuration
 * [Setting up Envizi‐SCI for data transfer to Envizi ESG Suite](Configure-Envizi‐SCI-for-data-transfer-to-Envizi-ESG-Suite)
 * [Using custom account styles with Envizi‐SCI](Using-custom-account-styles-with-Envizi‐SCI)
@@ -14,8 +10,6 @@ Welcome to the Envizi Supply Chain developer wiki
 
 ## Emissions and materiality
 * [Changing supplier materiality to physical units](Changing-supplier-materiality-to-physical-units)
-* [Replacing a subset of spend factors](Replacing-a-subset-of-spend-factors) (coming soon)
-* [Using average factors](Using-average-factors) (coming soon)
 
 ## Supplier portal
 * [Setting supplier contact information](Setting-supplier-contact-information)

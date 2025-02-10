@@ -2,13 +2,13 @@ Envizi-SCI can be configured to capture and report on scope 3 category 1 and cat
 
 There are two main approaches to capturing category 1 and 2 separately depending on the requirements - either a purchasing organization-based or a product-based approach.  Both methods will allow users to filter between PG&S and CG data using the corresponding filters in the Emissions overview dashboards, and allows an administrator to customize the summary report for synchronization to ESG reporting.  Using either approach, there are two primary tasks to perform:
 
-** Task 1 - Configure Envizi-SCI for emissions calculation and analysis **
+**Task 1 - Configure Envizi-SCI for emissions calculation and analysis**
 
 1. Set up master data files to account for category 1 and category 2 (explained below)
 2. Configure and upload data per standard implementation (see **existing docs link**)
 3. Analyze data in the Emissions management section of the application using filters for category 1 and 2
 
-** Task 2 - Configure Envizi-SCI for reporting synchronization **
+**Task 2 - Configure Envizi-SCI for reporting synchronization**
 
 1. Configure core Envizi ESG account styles to accept both category 1 and category 2 (see **existing docs link**)
 2. Configure an additional Summary report tab for reporting additional categories (explained below)
@@ -33,9 +33,11 @@ Note that the actual ID and name are not strict and can be defined as needed for
 When the products and or services purchased can be specifically categorized as PG&S versus CG, a product category based classification would be preferred.  This can be done by defining a Product category (L1, L2, or L3, but L1 is expected in most cases) to be used to designate each product ID as PG&S or CG in the Product mapping template, then referencing this Product category for each product in the Product template.  For example:
 
 Product template:
+
 ![image](https://github.com/user-attachments/assets/b1247bb9-edac-4a7e-9911-597be8ae959f)
 
 Product mapping template:
+
 ![image](https://github.com/user-attachments/assets/1ebd978b-3d38-4310-bbfd-98e9bdca5698)
 
 Note that the actual ID and name are not strict and can be defined as needed for the customer, for example in a preferred language. 

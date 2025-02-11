@@ -24,13 +24,13 @@ Using a purchasing organization:  If the purchasing organization is not being us
 
 ![image](https://github.com/user-attachments/assets/036b1966-1260-4dea-888b-7bfac542b319)
 
-Note that the actual ID and name are not strict and can be defined as needed for the customer, for example in a preferred language.   Alternatively, if purchasing organization is being used, and if the distinct purchasing organizations can each be designated as either a PG&S or CG organization, then any of the Organization L1, L2, or L3 category codes can be used (L1 would be expected in most requirements):
+Note that the actual ID and name are not strict and can be defined as needed for the customer, for example in a preferred language.   Alternatively, if purchasing organization is being used, and if the distinct purchasing organizations can each be designated as either a PG&S or CG organization, then the Organization L1 category code can be used:
 
 ![image](https://github.com/user-attachments/assets/160c3b6e-c1c6-4e78-9e34-9106404bc123)
 
 ### Option 2 - Using product category
 
-When the products and or services purchased can be specifically categorized as PG&S versus CG, a product category based classification would be preferred.  This can be done by defining a Product category (L1, L2, or L3, but L1 is expected in most cases) to be used to designate each product ID as PG&S or CG in the Product mapping template, then referencing this Product category for each product in the Product template.  For example:
+When the products and or services purchased can be specifically categorized as PG&S versus CG, a product category based classification would be preferred.  This can be done by defining a Product category L1 to be used to designate each product ID as PG&S or CG in the Product mapping template, then referencing this Product category for each product in the Product template.  For example:
 
 Product template:
 

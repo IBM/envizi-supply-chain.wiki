@@ -15,7 +15,7 @@ Welcome to the Envizi Supply Chain developer wiki
 * [Setting supplier contact information](Setting-supplier-contact-information)
 
 ## Demo tips and tricks
-* [Creating the LightTree demo scenario from an empty instance](Creating-the-LightTree-demo-scenario-from-an-empty-instance)
+* [Re-creating the LightTree demo scenario](Re‐creating-the-LightTree-demo-scenario-from-an-existing-instance)
 * [Reset the send request action](Reset-the-send-request-action)
 * [Enable the SBTi portal survey for a supplier](Enable-the-SBTi-portal-survey-for-a-supplier)
 

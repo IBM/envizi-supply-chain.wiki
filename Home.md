@@ -30,7 +30,7 @@ Welcome to the Envizi Supply Chain developer wiki
 * [Enable the SBTi portal survey for a supplier](Enable-the-SBTi-portal-survey-for-a-supplier)
 * [Data model introduction](Data-model-introduction)
 * [Tutorial ‐ Add a new supplier to a custom demo and capture PCF data](Tutorial-‐-Add-a-new-supplier-to-a-custom-demo-and-capture-PCF-data)
-* [TWC alert headlines: Severe Weather data integration](TWC-alert-headlines:-Severe-Weather-data-integration)
+* [TWC alert headlines: Severe Weather data integration](TWC-alert-headlines--Severe-Weather-data-integration)
 
 
 

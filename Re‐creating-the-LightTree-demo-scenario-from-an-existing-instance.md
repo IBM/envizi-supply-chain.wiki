@@ -51,7 +51,7 @@ Note: There is currently a gap in our calculation rules for hybrid and supplier-
 ![image](https://github.com/user-attachments/assets/8aa06167-ee35-419b-ab8f-e489704bed81)
 
 ### 6. Wait for all emissions to be calculated
- - Depending on system load the time for this can vary.  But, there should be zero "Unaccounted for emissions" on the Emissions dashboard
+ - Depending on system load the time for this can vary.  With the standard demo data set, you should see 2% "Unaccounted for emissions" on the Emissions dashboard, this indicates that all emissions calculations and compliance records have been created.
 
 ### 7. Load PCFs
 Purpose | File | Data map

@@ -12,6 +12,7 @@ The following are the page parameters that are configured
 1. **purchasingOrganizationFilter** : filter data on purchasing organization identifier
 2. **categoryLevelOneFilter** : filter data on product family code
 3. **purchasingLevelOneFilter** : filter data on purchasing organization category1 code
+4. **accountNumberPrefix**: the account number prefix for the page (it will be prefixed on all exports for this page)
 
 
 # Creating separate Summary pages
@@ -133,3 +134,54 @@ To get a filter back to the original state, where no filter is applied for that 
 ```
 
 ![image](https://github.com/user-attachments/assets/28cf4e6f-2073-4aeb-a913-5e202837cde6)
+
+
+
+##  **accountNumberPrefix**
+
+> 1. Go to the page builder and click on configure on the top right of the page
+> ![image](https://github.com/user-attachments/assets/082ac713-e223-4a89-b926-4c93d6e0db9e)
+
+
+> 2. In the panel, scroll down till you find 'accountNumberPrefix' and click on edit 
+> ![image](https://github.com/user-attachments/assets/4551f1ea-c99a-46a9-8584-7ff5e15956b9)
+
+
+> 3. Enter filter value for 'accountNumberPrefix' and click on 'edit'
+> ![image](https://github.com/user-attachments/assets/dbd3d3a3-275c-4eca-b885-98342b0850ee)
+
+
+> 4. Verify entered value in the main panel and click on done
+> ![image](https://github.com/user-attachments/assets/b8768535-c3f1-4a61-b55d-5b17fdc4c3f5)
+
+
+> 5. Click on 'save' button on the right top end of page builder
+>  ![image](https://github.com/user-attachments/assets/9dc9fde1-c049-45e4-9124-e6884528af1f)
+
+
+>  6. Go to the main page (dashboard page) and reload the page. By doing so recent configurations changes will be applied to the page.
+
+# FAQ
+
+**Question: how do I set the variables back to empty (as in the original state)?**
+
+To get a filter back to the original state, where no filter is applied for that area, you can take the following steps:
+
+1. Go to "Page builder" in the left nav. 
+2. Click on the name of the page you want to change context variables for. 
+3. Click on </> in the top right corner (to the left of the gear icon). 
+4. Scroll down to the bottom where `contextVariables` are set. Look for the one you want to set to the default state. For example, if I want to set `purchasingLevelOneFilter` to empty (so no filter is applied). I would set `contextVariables[7].testValue` to `""` like so:
+
+```
+
+    {
+      "name": "contextVariables[7].testValue",
+      "metaInformation": "contextOption",
+      "values": [
+        ""
+      ]
+    }
+
+```
+
+![image](https://github.com/user-attachments/assets/219652d0-7822-44b5-b834-e8d2bda68091)

@@ -110,33 +110,6 @@ The following are the page parameters that are configured
 >  6. Go to the main page (dashboard page) and reload the page. By doing so recent configurations changes will be applied to the page.
 
 
-# FAQ
-
-**Question: how do I set the variables back to empty (as in the original state)?**
-
-To get a filter back to the original state, where no filter is applied for that area, you can take the following steps:
-
-1. Go to "Page builder" in the left nav. 
-2. Click on the name of the page you want to change context variables for. 
-3. Click on </> in the top right corner (to the left of the gear icon). 
-4. Scroll down to the bottom where `contextVariables` are set. Look for the one you want to set to the default state. For example, if I want to set `purchasingLevelOneFilter` to empty (so no filter is applied). I would set `contextVariables[7].testValue` to `""` like so:
-
-```
-
-    {
-      "name": "contextVariables[7].testValue",
-      "metaInformation": "contextOption",
-      "values": [
-        ""
-      ]
-    }
-
-```
-
-![image](https://github.com/user-attachments/assets/28cf4e6f-2073-4aeb-a913-5e202837cde6)
-
-
-
 ##  **accountNumberPrefix**
 
 > 1. Go to the page builder and click on configure on the top right of the page

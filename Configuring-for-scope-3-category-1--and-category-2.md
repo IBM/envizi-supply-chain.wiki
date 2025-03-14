@@ -49,4 +49,4 @@ Note that the actual ID and name are not strict and can be defined as needed for
 
 ## Configure additional Summary report tabs for reporting additional categories
 
-[ee (Optional Category context variable configurations](https://github.com/IBM/envizi-supply-chain/wiki/Optional-Category-context-variable-configurations)
+See [Optional Category context variable configurations](https://github.com/IBM/envizi-supply-chain/wiki/Optional-Category-context-variable-configurations)

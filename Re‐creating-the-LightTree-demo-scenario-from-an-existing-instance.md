@@ -22,7 +22,7 @@ These instructions will show you how to refresh a tenant with the sample LightTr
 Purpose | File | Data map
 -- | -- | --
 Master -   Product | LightTree-master-Product.csv | masterDataProduct
-Master - Supplier | LightTree-master-Supplier.csv | masterDataProductMapping
+Master - Supplier | LightTree-master-Supplier.csv | masterDataSupplier
 Master - Purchasing organization | LightTree-master-Purchasing   organization.csv | masterDataPurchasingOrganization
 Master - Purchasing location | LightTree-master-Purchasing   location.csv | masterDataPurchasingLocation
 

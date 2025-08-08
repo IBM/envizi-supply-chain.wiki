@@ -45,7 +45,6 @@ Supplier - ESG survey | LightTree-supplier-ESG   survey.csv | supplierDataEsgSur
 Purpose | File | Data map
 -- | -- | --
 Transaction - Order Line | LightTree-transaction-Orderline-2024.csv | transactionDataOrderLine
-![image](https://github.com/user-attachments/assets/8aa06167-ee35-419b-ab8f-e489704bed81)
 
 ### 6. Wait for all emissions to be calculated
  - Depending on system load the time for this can vary.  When fully loaded, the Emissions Details dashboard should show XXX order lines with no emissions (this is intentional).

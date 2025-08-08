@@ -47,7 +47,7 @@ Purpose | File | Data map
 Transaction - Order Line | LightTree-transaction-Orderline-2024.csv | transactionDataOrderLine
 
 ### 6. Wait for all emissions to be calculated
- - Depending on system load the time for this can vary.  When fully loaded, the Emissions Details dashboard should show XXX order lines with no emissions (this is intentional).
+ - Depending on system load the time for this can vary.  When fully loaded, the Emissions Details dashboard should show 240 order lines with no emissions (this is intentional).
 
 ### 7. Load PCFs
 Purpose | File | Data map

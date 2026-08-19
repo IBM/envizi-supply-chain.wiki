@@ -2,7 +2,7 @@ These instructions will show you how to refresh a tenant with the sample LightTr
 
 ## Pre-requisites
 - Your tenant includes data upload for Factor, FactorGroup, and Factor provider organization (these are loaded by default)
-- [Download LightTree sample files](https://github.com/IBM/envizi-supply-chain/raw/refs/heads/main/Envizi-SCI-LightTree-data.zip)
+- Contact Envizi product management for the latest version of the sample data.
 
 ## Steps
 
@@ -41,20 +41,16 @@ Supplier - Emissions targets | LightTree-supplier-Emissions   targets.csv | supp
 Supplier - Corporate emissions | LightTree-supplier-Corporate   emissions.csv | supplierDataCorporateEmissions
 Supplier - ESG survey | LightTree-supplier-ESG   survey.csv | supplierDataEsgSurvey
 
-### 5. Load 2024 order lines
-Purpose | File | Data map
--- | -- | --
-Transaction - Order Line | LightTree-transaction-Orderline-2024.csv | transactionDataOrderLine
-
-### 6. Wait for all emissions to be calculated
+### 5. Wait for all emissions to be calculated
  - Depending on system load the time for this can vary.  When fully loaded, the Emissions Details dashboard should show 240 order lines with no emissions (this is intentional).
 
-### 7. Load PCFs
+### 6. Load PCFs
 Purpose | File | Data map
 -- | -- | --
 Supplier   - PCF | LightTree-supplier-PCF.csv | supplierDataPcf
 
-### 8. Load 2025 order lines
+### 7. Load 2025 and 2026 order lines
 Purpose | File | Data map
 -- | -- | --
-Transaction - Order Line | LightTree-transaction-Orderline.csv | transactionDataOrderLine
+Transaction - Order Line | LightTree-transaction-Order line-2025.csv | transactionDataOrderLine
+Transaction - Order Line | LightTree-transaction-Order line-2026.csv | transactionDataOrderLine

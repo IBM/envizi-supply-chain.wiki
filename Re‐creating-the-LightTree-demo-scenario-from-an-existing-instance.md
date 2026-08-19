@@ -42,7 +42,7 @@ Supplier - Corporate emissions | LightTree-supplier-Corporate   emissions.csv | 
 Supplier - ESG survey | LightTree-supplier-ESG   survey.csv | supplierDataEsgSurvey
 
 ### 5. Wait for all emissions to be calculated
- - Depending on system load the time for this can vary.  When fully loaded, the Emissions Details dashboard should show 240 order lines with no emissions (this is intentional).
+ - Depending on system load the time for this can vary.  When fully loaded, the Emissions Details dashboard should show <tbd> order lines with no emissions (this is intentional).
 
 ### 6. Load PCFs
 Purpose | File | Data map
